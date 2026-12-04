@@ -681,8 +681,8 @@
         border-color: var(--verde-pastel);
     }
     .logo-item img {
-        max-width: 100%;
-        max-height: 80px;
+        width: 100%;
+        height: 120px;
         object-fit: contain;
         margin-bottom: 14px;
         filter: grayscale(30%);
@@ -1396,6 +1396,22 @@
                 <span class="logo-name">Hoja nueva</span>
             </div>
 
+            <div class="logo-item">
+                <picture>
+                    <source srcset="logos_optimizados/UNAS.webp" type="image/webp">
+                    <img src="logos_optimizados/UNAS.jpeg" alt="agraria_selva" loading="lazy" width="200" height="80">
+                </picture>
+                <span class="logo-name">Universidad Nacional Agraria De La Selva</span>
+            </div>
+
+                        <div class="logo-item">
+                <picture>
+                    <source srcset="logos_optimizados/CARPISH.webp" type="image/webp">
+                    <img src="logos_optimizados/CARPISH.png" alt="carpish" loading="lazy" width="200" height="80">
+                </picture>
+                <span class="logo-name">Área de Conservación Regional Bosque Montano de Carpish</span>
+            </div>
+
         </div>
 
         <div style="text-align:center; margin-top:50px;">
@@ -1612,7 +1628,8 @@
             { coords: [-13.1749, -71.5872], nombre: "Wayqecha", region: "Cusco"},
             { coords: [-12.5690, -70.1001], nombre: "Los Amigos", region: "Madre de Dios"},
             { coords: [-9.2982, -76.00203], nombre: "Universidad Nacional Agraria De La Selva", region: "Huanuco"},
-            { coords: [-12.0517, -69.532561], nombre: "Hoja nueva", region: "Madre de Dios"}
+            { coords: [-12.0517, -69.532561], nombre: "Hoja nueva", region: "Madre de Dios"},
+            { coords: [-9.513985,-76.034865], nombre: "Area de Conservación Regional Bosque Montano de CARPISH", region: "Huanuco"}
         ];
 
         sitios.forEach(function(sitio) {
